@@ -1,0 +1,15 @@
+# -----------------------------------------------------------------------------
+# written by: Lawrence McDaniel
+#             https://lawrencemcdaniel.com
+#
+# usage:      The common platform requirements.
+#
+# pip-compile requirements/in/base.in -o requirements/base.txt
+# -----------------------------------------------------------------------------
+
+-r constraints.in
+
+openai==2.8.1
+python-dotenv==1.2.1
+PyMySQL==1.1.2
+pydantic==2.12.2
