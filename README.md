@@ -68,6 +68,8 @@ make docker-prune   # prune (permanently delete) all existing data in Docker: co
 - [Docker](https://docs.docker.com/): the Docker run-time environment for your operating system. Can be installed as a desktop application or as a service (daemon)
 - [Docker Compose](https://docs.docker.com/compose/install/): used to create your production container.
 
+- Creat a new branch for Docker debugging.
+
 ## Documentation
 
 Documentation is available here: [Documentation](./doc/)
